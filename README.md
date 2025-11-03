@@ -112,28 +112,9 @@ Regional news integration for digital media
 💼 github.com/yxshsharma19
 
 📸 Screenshots
-Description	Screenshot
-Streamlit Interface	(Add your screenshot here)
-Output Example	(Add your screenshot here)
+
 
 ⭐ If you like this project, give it a star on GitHub! ⭐
 
 
----
-
-### ✅ What You Should Do Now
-
-1. Create a file in your project root named **`README.md`**
-2. Copy the above content and paste it there
-3. Replace:
-   - `yourusername` → your actual GitHub username
-   - `your-email@example.com` → your email
-4. After that, run these commands in your terminal:
-   ```bash
-   git add README.md
-   git commit -m "Added professional README file"
-   git push
-
-
-Refresh your GitHub repository page — you’ll see this beautiful README appear instantly 😎
 ````
